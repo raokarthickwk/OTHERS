@@ -1,0 +1,18 @@
+{
+    "name": "my-local-n8n",
+    "version": "1.0.0",
+    "description": "Locally installed instance of n8n",
+    "main": "index.js",
+    "scripts": {
+        "preinstall": "echo 'Ensuring system build tools exist...'",
+        "install-n8n": "npm install n8n@latest --legacy-peer-deps",
+        "start": "n8n"
+    },
+    "dependencies": {
+        "n8n": "^1.0.0"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "private": true
+}
